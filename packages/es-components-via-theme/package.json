@@ -3,6 +3,7 @@
   "version": "21.15.2",
   "repository": "https://github.com/WTW-IM/es-components",
   "main": "dist/packages/es-components-via-theme/src/index.js",
+  "types": "dist/packages/es-components-via-theme/src/index.d.ts",
   "files": [
     "dist"
   ],
