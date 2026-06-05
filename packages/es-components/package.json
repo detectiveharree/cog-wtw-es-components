@@ -15,6 +15,20 @@
     "bundle"
   ],
   "types": "types/src/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./types/src/index.d.ts",
+      "import": "./lib/index.js",
+      "require": "./cjs/index.js",
+      "default": "./lib/index.js"
+    },
+    "./build-utils/jest": {
+      "types": "./build-utils/jest.d.ts",
+      "require": "./build-utils/jest.js",
+      "default": "./build-utils/jest.js"
+    },
+    "./package.json": "./package.json"
+  },
   "sideEffects": false,
   "scripts": {
     "build": "cross-env MAIN_BUILD=\"$( (git merge-base --is-ancestor HEAD origin/main && echo 'true') || echo 'false' )\" npm run rollup",
